@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* .tombol {
+  padding: 15px 10px;
+  margin: 10px;
+  color: rgb(82, 104, 230);
+  background-color: antiquewhite;
+}
+.tombol:hover {
+  background-color: brown;
+} */
+
+.container-nav {
+  background-color: #ce1764;
+  box-shadow: 5px 5px 10px #680224;
+}
+
+#hero {
+  padding: 20px;
+  margin: 0px;
+  float: left;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: larger;
+  font-weight: 500;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  box-shadow: inset 5px 5px 10px #14040b;
+  box-shadow: inset -5px -5px 10px #ce1764;
+  justify-content: end;
+}  
+
+.container-li {
+  float: left;
+  list-style: none;
+  margin: 17px;
+  font-size: large;
+}
+
+.a {
+  padding: 10px;
+  margin: 5px;
+  color: white;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+
+.container-hero {
+  padding: 10px;
+}
+
+#text-hero {
+  margin-top: 30px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 550;
+  font-style: normal;
+  font-size: 40pt;
+  color: white;
+}
+
+#txt{
+  margin-top: 0px;
+  font-weight: 300;
+  font-size: 15pt;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  vertical-align: top;
+}
+
+.hero {
+  margin-left: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0px;
+  margin-top: 90px;
+}
+
+img {
+  display: flex;
+  width: 250px;
+  height: 250px;
+  margin-top: -200px;
+  border-radius: 30%;
+  transition: border-radius 2s;
+  margin-left: 600px;
+  border: rgb(255, 255, 255) 5px solid;
+  box-shadow:5px 5px 10px #4e0637;
+}
+
+img:hover {
+  border-radius: 100%;
+}
+
+.box-text{
+  border: 0px; 
+  padding: 15px;         
+  background-color: #dd7ea5b7;
+  width: 600px;          
+  margin: 25px;   
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 24pt;
+  border-radius: 5%;
+    
+}
+
+.intro{
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 14pt;
+  border-radius: 5%;
+}
+
+.edu-box{
+  display: flex;
+  justify-content: end;
+}
